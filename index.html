@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <style>
+    
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f9;
+            background-image: url('images/background.jpg');
+            color: #333;
+            scroll-snap-type: none;
+            overflow: hidden;
+        }
+
+        .fort-card img:hover {
+            transform: scale(1.1);
+            filter: brightness(1.2);
+        }
+        footer {
+        position: fixed;
+        bottom: 0;
+        width: 100%;
+        background: #333;
+        color: white;
+        text-align: center;
+        padding: 10px;
+    }
+        html, body {
+        height: auto;
+        min-height: 100vh;
+        overflow-y: auto;
+    }
+
+
+        .footer a {
+            color: white;
+            margin: 0 10px;
+            text-decoration: none;
+        }
+
+        .footer a:hover {
+            text-decoration: underline;
+        }
+    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="images/logo.png" />
+    <title>FortXplore </title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body id="Body">
+    <header>
+        <nav class="navbar navbar-expand-lg bg-body">
+            <div class="container-fluid">
+
+                <a class="navbar-brand" href="index.html"><img class="logo" src="images/logo.png" alt=""
+                        height="50px">FortXplore
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <select id="state-select" class="form-select" onchange="showForts()">
+                                <option value="" disabled selected>Select a State</option>
+                                <option value="all">All States</option>
+                                <option value="rajasthan">Rajasthan</option>
+                                <option value="delhi">Delhi</option>
+                                <option value="telangana">Telangana</option>
+                                <option value="maharashtra">Maharashtra</option>
+                            </select>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <div id="main" class="main">
+
+        <div id="text">
+            <h1>FORTS</h1>
+            <p>Discover the awe-inspiring forts of India, each an enduring testament to the country’s glorious history
+                and strategic brilliance. From the towering ramparts of Rajasthan’s forts to the coastal fortifications
+                in Goa, every fort narrates a tale of valor, intrigue, and architectural mastery. These magnificent
+                structures, with their intricately carved walls and grandiose gates, offer a glimpse into the past where
+                kings and warriors once stood. Steeped in legend and surrounded by breathtaking landscapes, the forts of
+                India beckon history enthusiasts and travelers alike, promising an unforgettable journey through time.
+            </p>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="row justify-content-center">
+        <!-- Rajasthan Forts -->
+        <div class="fort-card" data-state="rajasthan">
+            <a href="https://maps.app.goo.gl/te1wqXiQiqedxatv9" target="_blank">
+                <img src="images/ambarfort.jpg" alt="Amber Fort">
+            </a>
+            <div class="fort-info">
+                <h2>Amber Fort</h2>
+                <p>Amber Fort is the most visited tourist place in the Jaipur. It was built in the 16th century by
+                    general of Akbar, Sawai Maan Singh. Later it was enhanced by Raja Jai Singh. It is made up of red
+                    sandstone and white sandstone and it is a wonderful architecture which is the combination of Hindu
+                    and Muslim style of embellishment. Inside the forts there are beautiful garden and has a unique
+                    structure and has many buildings like Sukh-Mandir, Sheesh Mahal, Moti Mahal and Sheela Devi Temple
+                    etc. It is also registered in UNESCO World Heritage site. We can enter Amber fort by Suraj Pole and
+                    it leads to the Jaleb Chowk which is the main courtyard.</p>
+                <a href="ambarfort.html">
+                    <button class="read-more">Read More</button>
+                </a>
+            </div>
+
+        </div>
+        <div id="overlay"></div>
+
+        <div class="fort-card" data-state="rajasthan">
+            <a href="https://maps.app.goo.gl/WqrAEsyXQquZBvWm6" target="_blank">
+                <img src="images/mehrangarh fort.jpg" alt="Mehrangarh Fort">
+            </a>
+            <div class="fort-info">
+                <h2>Mehrangarh Fort</h2>
+                <p>One of the largest forts in India, Mehrangarh Fort in Jodhpur is a stunning example of Rajput
+                    architecture.</p>
+                <a href="mehrangarhfort.html">
+                    <button class="read-more">Read More</button>
+                </a>
+            </div>
+        </div>
+        <div id="overlay"></div>
+
+        <div class="fort-card" data-state="rajasthan">
+            <a href="https://maps.app.goo.gl/PfwWru5tHU8nqU9y9" target="_blank">
+                <img src="images/jaislamer_fort.jpg" alt="Jaisalmer Fort">
+            </a>
+            <div class="fort-info">
+                <h2>Jaisalmer Fort</h2>
+                <p>Jaisalmer Fort, known as "Sonarquila" (Golden Fort), is one of India's most incredible and
+                    traditionally amazing forts. Situated inside the heart of the Thar Desert in Rajasthan, this
+                    architectural marvel symbolises the courage and power of Rajputana. The golden dunes of the fort
+                    sparkle underneath the bright sunlight, making it one of the most charming places in India.</p>
+                <a href="jaislamer_fort.html">
+                    <button class="read-more">Read More</button>
+                </a>
+            </div>
+        </div>
+        <div id="overlay"></div>
+
+        <div class="fort-card" data-state="rajasthan">
+            <a href="https://maps.app.goo.gl/EMZTb6TZJVbzNUit5" target="_blank">
+                <img src="images/chittorgarh_fort.jpg" alt="Chittorgarh Fort"> 
+            </a>
+            <div class="fort-info">
+                <h2>Chittorgarh Fort</h2>
+                <p>Chittorgarh Fort is one of the largest forts in India, known for its history and architectural
+                    brilliance.</p>
+                <a href="chittorgarh_fort.html">
+                    <button class="read-more">Read More</button>
+                </a>
+            </div>
+        </div>
+        <div id="overlay"></div>
+
+        <div class="fort-card" data-state="rajasthan">
+            <a href="https://maps.app.goo.gl/5mnnf8wsnTkpNh8o9" target="_blank">
+                <img src="images/Kumbhalgarh.jpg" alt="Kumbhalgarh Fort">
+            </a>
+            <div class="fort-info">
+                <h2>Kumbhalgarh Fort</h2>
+                <p>Famous for its massive walls, Kumbhalgarh Fort is a UNESCO World Heritage Site in Rajasthan.</p>
+                <a href="Kumbhalgarh.html">
+                    <button class="read-more">Read More</button>
+                </a>
+            </div>
+        </div>
+        <div id="overlay"></div>
+
+        <!-- Delhi Forts -->
+        <div class="fort-card" data-state="delhi">
+            <a href="https://maps.app.goo.gl/2MACiGwZCRYb2VKg6" target="_blank">
+                <img src="images/Red-Fort.jpg" alt="Red Fort">
+            </a>
+            <div class="fort-info">
+                <h2>Red Fort</h2>
+                <p>Situated in Delhi, the Red Fort is a symbol of India's rich history. Built by Mughal Emperor Shah
+                    Jahan, it is a UNESCO World Heritage Site.</p>
+                <a href="Red-Fort.html">
+                    <button class="read-more">Read More</button>
+                </a>
+            </div>
+        </div>
+        <div id="overlay"></div>
+
+        <div class="fort-card" data-state="delhi">
+            <a href="https://maps.app.goo.gl/HeH8EzAawjjRuKJK6" target="_blank">
+                <img src="images/purana-quila.jpg" alt="Purana Qila">
+            </a>
+            <div class="fort-info">
+                <h2>Purana Qila</h2>
+                <p>Purana Qila, or the Old Fort, is one of the oldest forts in Delhi, reflecting the architectural
+                    prowess of its time.</p>
+                <a href="purana-quila.html">
+                    <button class="read-more">Read More</button>
+                </a>
+            </div>
+        </div>
+        <div id="overlay"></div>
+
+        <div class="fort-card" data-state="delhi">
+            <a href="https://maps.app.goo.gl/2HB72qXh5YuZzeMd7" target="_blank">
+                <img src="images/tughlaqabadfort.jpg" alt="Tughlaqabad Fort">
+            </a>
+            <div class="fort-info">
+                <h2>Tughlaqabad Fort</h2>
+                <p>This fort was built by Ghiyas-ud-din Tughlaq and is an impressive example of medieval fortifications.
+                </p>
+                <a href="tughlaqabadfort.html">
+                    <button class="read-more">Read More</button>
+                </a>
+            </div>
+        </div>
+        <div id="overlay"></div>
+
+        <div class="fort-card" data-state="delhi">
+            <a href="https://maps.app.goo.gl/Rb1YLYEWMQZPB3nk6" target="_blank">
+                <img src="images/siri fort.png" alt="Siri Fort">
+            </a>
+            <div class="fort-info">
+                <h2>Siri Fort</h2>
+                <p>Siri Fort is a historical site that was part of the city built by Alauddin Khalji in Delhi.</p>
+                <a href="siri fort.html">
+                    <button class="read-more">Read More</button>
+                </a>
+            </div>
+        </div>
+        <div id="overlay"></div>
+
+        <div class="fort-card" data-state="delhi">
+            <a href="https://maps.app.goo.gl/UezKrRde7sZE1eXi7" target="_blank">
+                <img src="images/salimgarh-fort.jpeg" alt="Salimgarh Fort">
+            </a>
+            <div class="fort-info">
+                <h2>Salimgarh Fort</h2>
+                <p>Adjacent to the Red Fort, Salimgarh Fort has a rich history tied to the Mughal era.</p>
+                <a href="salimgarh-fort.html">
+                    <button class="read-more">Read More</button>
+                </a>
+            </div>
+        </div>
+        <div id="overlay"></div>
+
+        <!-- Telangana Forts -->
+        <div class="fort-card" data-state="telangana">
+            <a href="https://maps.app.goo.gl/rrYzToFGaSbNduV97" target="_blank">
+                <img src="images/Golconda_Fort.jpg" alt="Golconda Fort">
+            </a>
+            <div class="fort-info">
+                <h2>Golconda Fort</h2>
+                <p>Located in Hyderabad, Telangana, Golconda Fort is famous for its ingenious architecture and history
+                    as a center of the diamond trade.</p>
+                <a href="Golconda_Fort.html">
+                    <button class="read-more">Read More</button>
+                </a>
+            </div>
+        </div>
+        <div id="overlay"></div>
+
+        <div class="fort-card" data-state="telangana">
+            <a href="https://maps.app.goo.gl/wXjYbt3XuZc6FgNA6" target="_blank">
+                <img src="images/warangal fort.jpg" alt="Warangal Fort">
+            </a>
+            <div class="fort-info">
+                <h2>Warangal Fort</h2>
+                <p>Warangal Fort is a significant historic site showcasing the Kakatiya dynasty's architectural
+                    brilliance.</p>
+                <a href="warangal fort.html">
+                    <button class="read-more">Read More</button>
+                </a>
+            </div>
+        </div>
+        <div id="overlay"></div>
+
+        <div class="fort-card" data-state="telangana">
+            <a href="https://maps.app.goo.gl/vJqzim753Y92rxT8A" target="_blank">
+                <img src="images/Bhongir-Fort.jpg" alt="Bhongir Fort">
+            </a>
+            <div class="fort-info">
+                <h2>Bhongir Fort</h2>
+                <p>Bhongir Fort is perched atop a monolithic hill, offering stunning views and historical significance.
+                </p>
+                <a href="Bhongir-Fort.html">
+                    <button class="read-more">Read More</button>
+                </a>
+            </div>
+        </div>
+        <div id="overlay"></div>
+
+        <div class="fort-card" data-state="telangana">
+            <a href="https://maps.app.goo.gl/cJTJsLK6AN8Fbe986" target="_blank">
+                <img src="images/elgandal fort.jpg" alt="Elgandal Fort">
+            </a>
+            <div class="fort-info">
+                <h2>Elgandal Fort</h2>
+                <p>This fort near Karimnagar reflects the medieval architecture of Telangana.</p>
+                <a href="elgandalfort.html">
+                    <button class="read-more">Read More</button>
+                </a>
+            </div>
+        </div>
+        <div id="overlay"></div>
+
+        <div class="fort-card" data-state="telangana">
+            <a href="https://maps.app.goo.gl/ohfb2qpw1xbH5xAT8" target="_blank">
+                <img src="images/Khammam_Fort.jpg" alt="Khammam Fort">
+            </a>
+            <div class="fort-info">
+                <h2>Khammam Fort</h2>
+                <p>Khammam Fort has a rich history and is a mix of Hindu and Muslim architectural styles.</p>
+                <a href="Khammam_Fort.html">
+                    <button class="read-more">Read More</button>
+                </a>
+            </div>
+        </div>
+        <div id="overlay"></div>
+
+        <!-- Maharashtra Forts -->
+        <div class="fort-card" data-state="maharashtra">
+            <a href="https://maps.app.goo.gl/Ba8GbLTyoixXHpFC6" target="_blank">
+                <img src="images/raigadfort.jpg" alt="Raigad Fort">
+            </a>
+            <div class="fort-info">
+                <h2>Raigad Fort</h2>
+                <p>Raigad Fort was the capital of the Maratha Empire from 1674 to 1818. It is located on a hilltop in
+                    the Sahyadri Mountains and is considered to be one of the most important forts in Indian history.
+                    The fort is well-preserved and offers stunning views of the surrounding countryside.</p>
+
+                <a href="raigadfort.html">
+                    <button class="read-more">Read More</button>
+                </a>
+            </div>
+
+        </div>
+        <div id="overlay"></div>
+
+        <div class="fort-card" data-state="maharashtra">
+            <a href="https://maps.app.goo.gl/4Y6wRrMN6SiAGz726" target="_blank">
+                <img src="images/sinhagadfort.jpg" alt="Sinhagad Fort">
+            </a>
+            <div class="fort-info">
+                <h2>Sinhagad Fort</h2>
+                <p>Sinhagad Fort, near Pune in Maharashtra, is known for its strategic location and historical battles,
+                    including the Battle of Sinhagad.</p>
+                <a href="sinhagadfort.html">
+                    <button class="read-more">Read More</button>
+                </a>
+            </div>
+        </div>
+        <div id="overlay"></div>
+
+
+        <div class="fort-card" data-state="maharashtra">
+            <a href="https://maps.app.goo.gl/WoDSzB3iMSqK7wY16" target="_blank">
+                <img src="images/pratapgadfort.jpg" alt="Pratapgad Fort">
+            </a>
+            <div class="fort-info">
+                <h2>Pratapgad Fort</h2>
+                <p>Pratapgad Fort, located in Satara, Maharashtra, is famous for the Battle of Pratapgad fought between
+                    Shivaji Maharaj and Afzal Khan.</p>
+                <a href="pratapgadfort.html">
+                    <button class="read-more">Read More</button>
+                </a>
+            </div>
+        </div>
+        <div id="overlay"></div>
+
+
+        <div class="fort-card" data-state="maharashtra">
+            <a href="https://maps.app.goo.gl/EFKEWKfMi5HUzQL29" target="_blank">
+                <img src="images/toranafort.jpg" alt="Torna Fort">
+            </a>
+            <div class="fort-info">
+                <h2>Torna Fort</h2>
+                <p>Torna Fort is historically significant as the first fort captured by Shivaji Maharaj at the age of
+                    16.</p>
+                <a href="toranafort.html">
+                    <button class="read-more">Read More</button>
+                </a>
+            </div>
+        </div>
+        <div id="overlay"></div>
+
+        <div class="fort-card" data-state="maharashtra">
+            <a href="https://www.google.com/maps/search/panhala+fort+google+map+location/@16.8015696,74.1062635,14z?entry=s&sa=X"
+                target="_blank">
+                <img src="images/Panhala fort.jpg" alt="Panhala fort">
+            </a>
+            <div class="fort-info">
+                <h2>Panhala Fort</h2>
+                <p>Located near Kolhapur, In 1659, after the death of the Bijapur general Afzal Khan, in the ensuing
+                    confusion Chhatrapati Shivaji Maharaj took Panhala from Bijapur. In May 1660, to win back the
+                    fort from Chhatrapati Shivaji Maharaj, Adil Shah II (1656–1672) of Bijapur sent his army under the
+                    command of Siddi Johar to lay siege to Panhala..</p>
+                <a href="Panhalafort.html">
+                    <button class="read-more">Read More</button>
+                </a>
+            </div>
+        </div>
+        <div id="overlay"></div>
+
+        <div class="fort-card" data-state="maharashtra">
+            <a href="https://maps.app.goo.gl/rmpzCx7pSbbBSDpV7" target="_blank">
+                <img src="images/shivnerifort.jpg" alt="Shivneri Fort">
+            </a>
+            <div class="fort-info">
+                <h2>Shivneri Fort</h2>
+                <p>Shivneri got its name as it was under the possession of the Yadavas of Devagiri. This fort was mainly
+                    used to guard the old trading route from Desh to the port city of Kalyan. The place passed on to the
+                    Bahmani Sultanate after the weakening of Delhi Sultanate during the 15th century and it then passed
+                    on to the Ahmadnagar Sultanate in the 16th century. In 1595, a Maratha chief named Maloji Bhosale,
+                    the grandfather of Shivaji Bhosale, was ennobled by the Ahmadnagar Sultan, Bahadur Nizam Shah and he
+                    gave him Shivneri and Chakan. Shivaji was born at the fort on 19 February 1630, and spent his
+                    childhood there.</p>
+                <a href="shivnerifort.html">
+                    <button class="read-more">Read More</button>
+                </a>
+            </div>
+        </div>
+        <div id="overlay"></div>
+      </div>
+    </div>
+
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            if (window.location.pathname.includes("index.html") || window.location.pathname === "/") {
+                document.querySelector(".container").style.display = "none";
+            }
+        });
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+        integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js"
+        integrity="sha384-0pUGZvbkm6XF6gxjEnlmuGrJXVbNuzT9qBBavbLwCsOGabYfZo0T0to5eqruptLy"
+        crossorigin="anonymous"></script>
+    <script src="script.js"></script>
+    <footer class="footer">
+        <p>&copy; 2025 FortXplore. All Rights Reserved.</p>
+
+        <p>Read more about forts:</p>
+<a href="https://en.wikipedia.org/wiki/Forts_in_India" target="_blank">Wikipedia (English)</a>
+<a href="https://mr.wikipedia.org/wiki/भारतातील_किल्ले" target="_blank">विकिपीडिया (Marathi)</a>
+<p>Read more about forts:</p>
+<select onchange="goToWiki(this.value)">
+  <option value="">Select Language</option>
+  <option value="https://en.wikipedia.org/wiki/Forts_in_India">English</option>
+  <option value="https://mr.wikipedia.org/wiki/भारतातील_किल्ले">मराठी</option>
+</select>
+        <a href="about.html">About Us</a>
+        <a href="index.html">Home</a>
+        <a href="feedbackform.html">FeedBack Form</a>
+    </footer>
+</body>
+
+</html>
